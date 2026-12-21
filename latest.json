@@ -1,7 +1,7 @@
 {
-    "version":  "0.1.0",
+    "version":  "0.1.2",
     "url":  "https://github.com/kklidi/BIMSASU-release/releases/latest",
-    "notes":  "첫 공개 버전입니다. Revit 2024~2027, 도면·문자·검토·모델·보기 22개 기능.",
+    "notes":  "새 기능 주심도(구조 기둥을 키워 그린 주심도를 한 장에)와 Model Compare(모델 요약을 저장해 두 모델·두 버전 비교)가 생겼습니다. Why Hidden은 그리드·레벨·룸이 안 보이는 까닭을 더 자세히 알려 줍니다. Sheet Sync는 일부 시트만 내보낼 수 있고, 리본의 About BIMSASU 버튼은 업데이트 확인으로 바뀌었습니다. 모든 창의 긴 설명은 툴팁으로 옮겼습니다.",
     "minVersion":  "",
     "minVersionMessage":  ""
 }
