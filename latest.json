@@ -1,7 +1,7 @@
 {
-    "version":  "0.1.2",
+    "version":  "0.1.3",
     "url":  "https://github.com/kklidi/BIMSASU-release/releases/latest",
-    "notes":  "새 기능 주심도(구조 기둥을 키워 그린 주심도를 한 장에)와 Model Compare(모델 요약을 저장해 두 모델·두 버전 비교)가 생겼습니다. Why Hidden은 그리드·레벨·룸이 안 보이는 까닭을 더 자세히 알려 줍니다. Sheet Sync는 일부 시트만 내보낼 수 있고, 리본의 About BIMSASU 버튼은 업데이트 확인으로 바뀌었습니다. 모든 창의 긴 설명은 툴팁으로 옮겼습니다.",
+    "notes":  "Why Hidden이 링크 모델 안의 요소도 진단하고, 찾는 원인이 늘었습니다. 주심도는 따로 그릴 레벨을 고를 수 있고, 돌아간 그리드의 기둥표를 고쳤습니다. Schedule Colors의 같음 조건은 글자 열에서 글자가 완전히 같을 때만 칠합니다(저장해 둔 규칙이 전보다 덜 칠할 수 있음). Grid to Crop·Excel Table·Submit Check·Model Cleanup의 결함도 고쳤습니다.",
     "minVersion":  "",
     "minVersionMessage":  ""
 }
